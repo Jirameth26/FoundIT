@@ -93,6 +93,6 @@ FoundIT/
 
 ## 👥 Contributors
 
-- `นายสราวุฒิ พรมโคตร`
-- `นายจิรเมธ จุ้ยกำจร`
-- `นายปัญจพล สุวรรณรังษี`
+- Panjapol Suwanarangsee
+- Jirameth Juikumjorn
+- Sarawut Promkhot
