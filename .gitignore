@@ -1,0 +1,5 @@
+.DS_Store
+.env
+api/db.local.php
+node_modules/
+vendor/
